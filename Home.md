@@ -2,7 +2,7 @@
 Welcome to the VR-superAuto wiki!
 
 VR mod for all games. Virtual Reality
-Auto depth VR prediction, AI
+Auto depth VR prediction, precedion, AI
 
 VR everything on your desktop without SteamVR, in addition uses of WebRTC, recordRTC This program app can do auto (VR depth) immersive for all computer screen videos, games, (needed direct display headset)
 
