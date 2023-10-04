@@ -26,7 +26,7 @@ put browser full-screen
 
 uses of third software "vitrite", press keyboard ctrl+shift+2 to use
 
-put "vr93.html" transparent as above, both browser displayed, change below for both video a little bit to functionable
+put "vr93.html" transparent as above, both browsers displayed, change below for both videos a little bit to functionable
 
 enjoy pain-free VR desktop without crashing to any StreamVR bugs!
 
