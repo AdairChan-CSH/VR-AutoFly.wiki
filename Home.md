@@ -1,5 +1,5 @@
 
-Welcome to the VR-superAutoFly wiki!
+Welcome to the VR-AutoFly wiki!
 
 VR mod for all games. Virtual Reality
 Auto depth VR prediction, precedion, AI
