@@ -4,7 +4,7 @@ Welcome to the VR-AutoFly wiki!
 VR mod for all games. Virtual Reality
 Auto depth VR prediction, precedion, AI
 
-VR everything on your desktop without SteamVR, in addition uses of WebRTC, recordRTC This program app can do auto (VR depth) immersive for all computer screen videos, games, (needed direct display headset)
+VR everything on your desktop without SteamVR, in addition uses of WebRTC, recordRTC This program app can do auto (VR depth) immersive for all computer screen videos, games, (needed direct display headset), low requirements, low overhead
 
 How to use:
 
@@ -33,3 +33,4 @@ enjoy pain-free VR desktop without crashing to any StreamVR bugs!
 This program provide VR depth immersive and excitment automatically.
 
 Author : Adair Chan
+c.genknight@gmail.com
