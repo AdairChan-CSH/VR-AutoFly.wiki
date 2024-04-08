@@ -24,7 +24,7 @@ look for previous browser in your VR headset
 
 put browser full-screen
 
-uses of third party software "vitrite", press keyboard ctrl+shift+2 to use(or try ctrl+shift+7 video with screen recorder)
+uses of third party software "vitrite", press keyboard ctrl+shift+2 to use
 
 put "vr93.html" transparent as above, both browsers displayed, change below for both videos a little bit to functionable
 
